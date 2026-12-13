@@ -2,7 +2,7 @@ GalHub
 
 作品及角色图像归各自的权利人所有。
 
-游戏与角色资料参考 VNDB、批评空间，横幅来自相应作品的 Steam 商店页。
+游戏与角色资料参考 VNDB、批评空间。封面及场景素材来自 VNDB、Steam 商店及 NextMoe 的公开展示图，部分为重绘图或使用游戏画面排版。
 
 批评空间数据快照 2026-11-12 · https://huggingface.co/buckets/vn-archive/mirrors
 

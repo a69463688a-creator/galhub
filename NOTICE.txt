@@ -4,6 +4,12 @@ GalHub
 
 游戏与角色资料参考 VNDB、批评空间，横幅来自相应作品的 Steam 商店页。
 
+批评空间数据快照 2026-11-12 · https://huggingface.co/buckets/vn-archive/mirrors
+
+Metadata © VNDB contributors · https://vndb.org/d14 · https://opendatacommons.org/licenses/odbl/1-0/
+
+部分中文别名参考 NextMoe · https://developer.nextmoe.dev/。部分封面取自同作其他发行版。
+
 vue
 
 The MIT License (MIT)

@@ -10,6 +10,8 @@
 
 演职员及角色资料 · VNDB 2026-12-13 · https://dl.vndb.org/dump/
 
+角色生日 · VNDB 2026-12-13 及 Bangumi Archive 2026-12-08。角色页标有各自的资料来源。
+
 补充作品与角色关系、会社、公开头像索引 · Bangumi Archive 2026-12-08 · https://github.com/bangumi/Archive · https://bgm.tv/
 
 传颂之物系列角色资料及立绘 · AQUAPLUS · https://aquaplus.jp/uta/
